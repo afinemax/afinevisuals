@@ -1,20 +1,33 @@
+
 # afinevisuals
 
 I'm [Maxwell A. Fine](https://afinemax.github.io/afinemax1/), a PhD researcher at McGill University studying fast radio bursts (FRBs) and radio astronomy.
 
-The visualizations in this repository are created in `python` using the `manim` package, originally developed by Grant Sanderson
- aka [3Blue1Brown](https://www.youtube.com/@3blue1brown), and `matplotlib`, 
+The visualizations in this repository are created in `python` using `manim`, originally developed by Grant Sanderson (aka [3Blue1Brown](https://www.youtube.com/@3blue1brown)), and `matplotlib`.
 
-If you would like a custom visualization, modifications to an existing one, alternative colours, different formats, or removal of my copyright watermark (©), please feel free to contact me! My email can be found on the sidebar of my  [GitHub profile](https://github.com/afinemax).
+If you would like a custom visualization, modifications to an existing one, alternative colours, different formats, or removal of my copyright watermark (©), please feel free to contact me! My email can be found on the sidebar of my [GitHub profile](https://github.com/afinemax).
+
+---
+
+### Featured Visualization — Cold Plasma Dispersion
+
+https://github.com/afinemax/afinevisuals/blob/main/cold_plasma_dispersion/cold_plasma_dispersion.mp4
+
+*The frequency-dependent propagation of a short radio pulse through a cold plasma.*
 
 ---
 
 ## Table of Contents
 
+| Visualization | Description |
+|---|---|
+| [Cold Plasma Dispersion](https://github.com/afinemax/afinevisuals/tree/main/cold_plasma_dispersion) | Frequency-dependent propagation of radio light through a cold plasma. |
+
 ---
+
 ## Converting MP4s to GIFs
 
-GIFs (`.gif`) are often preferable to MP4s (`.mp4`) in presentations because they support automatic playback and seamless looping. However, GIFs are considerably larger than MP4s, making them difficult to host on GitHub. You can email me directly for a `.gif` as well if its one one already uploaded here. 
+GIFs (`.gif`) are often preferable to MP4s (`.mp4`) in presentations because they support automatic playback and seamless looping. However, GIFs are considerably larger than MP4s, making them difficult to host on GitHub. You can also email me directly for a `.gif` version if one is not already uploaded here.
 
 As such, I have primarily uploaded the MP4 versions of my animations. These can easily be converted to GIFs using [FFmpeg](https://ffmpeg.org/).
 
