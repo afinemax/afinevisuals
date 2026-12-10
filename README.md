@@ -16,4 +16,5 @@ If you would like a custom visualization, modifications to an existing one, alte
 | Visualization | Description |
 |---|---|
 | [Cold Plasma Dispersion](https://github.com/afinemax/afinevisuals/tree/main/cold_plasma_dispersion) | Frequency-dependent propagation of radio light through a cold plasma. |
-| [Theoretical FRB Periodic Activity Windows](https://github.com/afinemax/afinevisuals/tree/main/frb_periodic_activity_windows) | Visualization of periodic activity windows from repeating fast radio bursts (FRBs) sources. |
+| [Theoretical FRB Periodic Activity Windows](https://github.com/afinemax/afinevisuals/tree/main/frb_periodic_activity_windows) | Visualization of periodic activity windows of repeating fast radio burst (FRB) sources. |
+| [Polarization of Light](https://github.com/afinemax/afinevisuals/tree/main/polarization) | Animated visualization of linear and circular polarization of electromagnetic waves. |
