@@ -1,14 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
 # afinevisuals
 
 I'm [Maxwell A. Fine](https://afinemax.github.io/afinemax1/), a PhD researcher at McGill University studying fast radio bursts (FRBs) and radio astronomy.
@@ -18,9 +8,7 @@ The visualizations in this repository are created in `python` using `manim`, ori
 If you would like a custom visualization, modifications to an existing one, alternative colours, different formats, or removal of my copyright watermark (©), please feel free to contact me! My email can be found on the sidebar of my [GitHub profile](https://github.com/afinemax).
 
 
-![Cold Plasma Dispersion](https://afinemax.github.io/afinemax1/cold_plasma_dispersion.gif)
-
-
+![Cold Plasma Dispersion](./cold_plasma_dispersion/cold_plasma_dispersion.webp)
 
 
 ## Table of Contents
