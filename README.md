@@ -1,4 +1,8 @@
 
+
+
+
+
 # afinevisuals
 
 I'm [Maxwell A. Fine](https://afinemax.github.io/afinemax1/), a PhD researcher at McGill University studying fast radio bursts (FRBs) and radio astronomy.
@@ -11,7 +15,6 @@ If you would like a custom visualization, modifications to an existing one, alte
 
 ### Featured Visualization — Cold Plasma Dispersion
 
-https://github.com/afinemax/afinevisuals/blob/main/cold_plasma_dispersion/cold_plasma_dispersion.mp4
 
 *The frequency-dependent propagation of a short radio pulse through a cold plasma.*
 
