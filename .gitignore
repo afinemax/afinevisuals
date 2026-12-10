@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.py
+.ipynb
+
+# Manim temporary renders
+media/
+partial_movie_files/
+
+# Large rendered animations
+*.webm
+*.gif
+
+# Temporary files
+*.tmp
+*.log
+
+# Large data files
+*.npz
+*.fits
+*.h5
+
+# Private configuration
+.env
