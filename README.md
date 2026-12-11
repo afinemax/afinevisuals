@@ -1,5 +1,6 @@
 
 # afinevisuals
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 I'm [Maxwell A. Fine](https://afinemax.github.io/afinemax1/), a PhD researcher at McGill University studying fast radio bursts (FRBs) and radio astronomy.
 
@@ -19,3 +20,16 @@ If you would like a custom visualization, modifications to an existing one, alte
 | [Theoretical FRB Periodic Activity Windows](https://github.com/afinemax/afinevisuals/tree/main/frb_periodic_activity_windows) | Visualization of periodic activity windows of repeating fast radio burst (FRB) sources. |
 | [Polarization of Light](https://github.com/afinemax/afinevisuals/tree/main/polarization) | Animated visualization of linear and circular polarization of electromagnetic waves. |
 | [Faraday Rotation](https://github.com/afinemax/afinevisuals/tree/main/faraday_rotation) | Animated visualization of the rotation of the polarization angle of light propagating through a magnetized cold plasma. |
+
+## License
+
+© Maxwell A. Fine
+
+All original visualizations and animations in this repository are
+licensed under the [Creative Commons Attribution 4.0 International
+License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Use in scientific research, presentations, teaching, and public
+outreach is encouraged.
+
+See [LICENSE.md](LICENSE.md) for details.
